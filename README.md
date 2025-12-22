@@ -46,6 +46,19 @@ I aim to build intelligent, ethical, and impactful AI systems that bridge resear
 ![Souvik's GitHub stats](https://github-readme-stats.vercel.app/api?username=pramanik-souvik&show_icons=true&theme=default&include_all_commits=true&hide_rank=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pramanik-souvik&layout=compact)  
 
+<div align="center">
+  <img height="180em" src="https://github-readme-stats-five-nu-87.vercel.app/api?username=pramanik-souvik&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats-five-nu-87.vercel.app/api/top-langs/?username=pramanik-souvik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&hide=html,css"/>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/github/stars/atikulmunna?style=for-the-badge&logo=github&logoColor=white&color=yellow" alt="Total Stars"/>
+  <img src="https://img.shields.io/github/followers/atikulmunna?style=for-the-badge&logo=github&logoColor=white&color=blue" alt="Followers"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pramanik-souvik&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Graph"/>
+</div>
 ---
 
 ## 📫 Connect With Me
