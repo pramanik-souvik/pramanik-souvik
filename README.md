@@ -48,6 +48,10 @@ I work on NLP and multimodal learning, mostly for low-resource languages. Bengal
 **ML:** PyTorch, Hugging Face Transformers, PEFT, scikit-learn, PennyLane, Ultralytics YOLO<br>
 **Other:** Git, Linux, LaTeX, Jupyter, Kaggle and Colab GPUs, Node.js, PostgreSQL
 
+## GitHub activity
+
+<img src="https://raw.githubusercontent.com/pramanik-souvik/pramanik-souvik/main/metrics.svg" alt="GitHub metrics for pramanik-souvik" width="100%">
+
 ## Contact
 
 I'm open to research collaborations and happy to talk about PhD positions. Email is the fastest way to reach me: [pramanik-souvik@protonmail.com](mailto:pramanik-souvik@protonmail.com).
