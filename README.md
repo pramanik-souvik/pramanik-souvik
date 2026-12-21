@@ -1,23 +1,53 @@
-<h1 align="center">Hi 👋, I'm Souvik</h1>
-<h3 align="center">A passionate Gamer</h3>
+# Souvik Pramanik
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pramanik-souvik&label=Profile%20views&color=0e75b6&style=flat" alt="pramanik-souvik" /> </p>
+Research Assistant at North South University, Dhaka. BSc in Computer Science and Engineering, in progress.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pramanik-souvik" alt="pramanik-souvik" /></a> </p>
+I work on NLP and multimodal learning, mostly for low-resource languages. Bengali is the one I spend the most time on, because it has hundreds of millions of speakers and very few good benchmarks. My other work covers vision-language models, quantum machine learning for medical imaging, and how to evaluate models honestly: multiple seeds, leakage checks, and held-out data that stays held out. I plan to do a PhD in language and multimodal AI.
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+[![Website](https://img.shields.io/badge/Website-pramanik--souvik.github.io-0D6E6E?style=flat-square)](https://pramanik-souvik.github.io)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=nfpXz9gAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Souvik-Pramanik-3)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pramaniksouvik-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pramaniksouvik)
+[![Email](https://img.shields.io/badge/Email-pramanik--souvik%40protonmail.com-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:pramanik-souvik@protonmail.com)
 
-- 🔭 I’m currently working on [X](www.github.vom)
+## Research interests
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+- Bengali and other low-resource language NLP: sentiment, hate speech, dialects, question answering
+- Vision-language models and multimodal fusion (memes, posters, medical images)
+- LLM fine-tuning and evaluation (LoRA/QLoRA, zero-shot baselines)
+- Quantum machine learning: hybrid CNN + variational quantum circuit classifiers
+- Reliable evaluation for medical imaging and other high-stakes settings
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## Selected research code
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pramanik-souvik&show_icons=true&locale=en&layout=compact" alt="pramanik-souvik" /></p>
+| Project | What it is |
+|---|---|
+| [Anatomy-Informed Masking for Brain Tumor MRI](https://github.com/pramanik-souvik/Anatomy-Informed-Masking-Brain-Tumor-Classification) | A five-seed, leakage-audited test of whether anatomy-aware SimMIM masking actually helps Swin-Tiny on brain tumor MRI. It shows how a single-run ablation can be misleading. |
+| [XAI Readiness Audit, Dhaka](https://github.com/pramanik-souvik/xai-readiness-audit-dhaka) | An 18-indicator implementation-readiness audit of explainable AI for occupational lung-disease surveillance. The pooled AUC of 0.90 drops to 0.49 on unseen occupations. |
+| [Quantum Bone Fracture Classification](https://github.com/pramanik-souvik/bone-fracture-detection-using-quantum-machine-learning) | Ten CNN backbones paired with a PennyLane variational quantum circuit head for ten-class fracture X-ray classification. |
+| [Hateful Meme Detection](https://github.com/pramanik-souvik/multimodal-facebook-hateful-meme-detection) | CLIP, BLIP, FLAVA, SigLIP and ViLT against late-fusion baselines and a small from-scratch VLM, with energy use tracked through CodeCarbon. |
+| [VLMs for Movie Genre Prediction](https://github.com/pramanik-souvik/comparing-vlms-for-movie-genre-prediction) | Fine-tuned CLIP, FLAVA, BLIP and ViLT predicting genre from a poster plus plot text. |
+| [MemoSen: Bengali Meme Sentiment](https://github.com/pramanik-souvik/MemoSen-Multimodal-Sentiment-Analysis) | Image and text fusion for sentiment in Bengali memes, compared against VLM baselines. |
+| [SentNoB Sentiment](https://github.com/pramanik-souvik/SentNob-Bengali-Sentiment-Analysis) | Noisy Bengali social media sentiment: classical baselines vs. BanglaBERT, XLM-R and ensembles. |
+| [Romanized Hindi Sarcasm](https://github.com/pramanik-souvik/romanized-hindi-sarcasm) | Sarcasm detection in code-mixed text with fine-tuned encoders and zero-shot Llama, Gemma, Mistral and Phi-4. |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pramanik-souvik&show_icons=true&locale=en" alt="pramanik-souvik" /></p>
+## Things I built
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pramanik-souvik&" alt="pramanik-souvik" /></p>
+| Project | Stack |
+|---|---|
+| [glass-mac-suite](https://github.com/pramanik-souvik/glass-mac-suite): Liquid Glass macOS apps: a notch hub, a ⌥Space launcher and a desktop launcher with focus modes | Swift, AppKit |
+| [simple-http-server](https://github.com/pramanik-souvik/simple-http-server): multi-threaded static file server with a thread pool, from raw sockets up | C++17 |
+| [mini-malloc](https://github.com/pramanik-souvik/mini-malloc): malloc, free, calloc and realloc on top of `sbrk` | C |
+| [lexismith-ai](https://github.com/pramanik-souvik/lexismith-ai): full-stack AI writing tool that still works offline when the API is down | Next.js, Express, Prisma, PostgreSQL |
+| [readme-generator](https://github.com/pramanik-souvik/readme-generator): README builder in the browser with live preview | JavaScript |
+| [music-recommendation](https://github.com/pramanik-souvik/music-recommendation): mood- and genre-based song recommender using K-Means | Java, JavaFX, Weka |
+
+## Tools I use
+
+**Languages:** Python, C, C++, Java, TypeScript, Swift, SQL<br>
+**ML:** PyTorch, Hugging Face Transformers, PEFT, scikit-learn, PennyLane, Ultralytics YOLO<br>
+**Other:** Git, Linux, LaTeX, Jupyter, Kaggle and Colab GPUs, Node.js, PostgreSQL
+
+## Contact
+
+I'm open to research collaborations and happy to talk about PhD positions. Email is the fastest way to reach me: [pramanik-souvik@protonmail.com](mailto:pramanik-souvik@protonmail.com).
