@@ -28,4 +28,4 @@ jobs:
           plugin_languages_ignored: jupyter notebook, html, css, tex, shell, makefile, cmake
           plugin_languages_details: percentage
           plugin_languages_limit: 8
-          plugin_languages_threshold: 2%
+          plugin_languages_threshold: 0%
